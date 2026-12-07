@@ -1,5 +1,74 @@
 {
-  "status": "no-new",
+  "status": "published",
   "checkedOn": "2026-12-07",
-  "reason": "translation-unavailable"
+  "title": "Eisenkot says he is ready to form Israeli government",
+  "titleZh": "艾森科特表示他已準備好組成以色列政府",
+  "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+  "summaryZh": "他的這番宣告使他離取代班傑明·尼坦雅胡 (Benjamin Netanyahu) 又邁進了一步，朝著少數派政府的方向前進。",
+  "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+  "published": "Mon, 07 Dec 2026 01:32:32 GMT",
+  "source": "BBC News · World",
+  "contentType": "rss-summary",
+  "paragraphs": [
+    {
+      "en": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "zh": "他的聲明使他更接近取代班傑明·尼坦雅胡 (Benjamin Netanyahu)，朝向少數派政府邁進。"
+    }
+  ],
+  "words": [
+    {
+      "word": "declaration",
+      "meaning": "申報",
+      "example": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government."
+    },
+    {
+      "word": "government",
+      "meaning": "政",
+      "example": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government."
+    },
+    {
+      "word": "replacing",
+      "meaning": "正在替換...",
+      "example": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government."
+    },
+    {
+      "word": "minority",
+      "meaning": "少數",
+      "example": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government."
+    },
+    {
+      "word": "closer",
+      "meaning": "更近",
+      "example": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government."
+    }
+  ],
+  "questions": [
+    {
+      "question": "在文章中，‘declaration’ 最接近哪個意思？",
+      "options": [
+        "政",
+        "正在替換...",
+        "申報"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "在文章中，‘government’ 最接近哪個意思？",
+      "options": [
+        "正在替換...",
+        "政",
+        "申報"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "在文章中，‘replacing’ 最接近哪個意思？",
+      "options": [
+        "正在替換...",
+        "申報",
+        "政"
+      ],
+      "answer": 0
+    }
+  ]
 }
