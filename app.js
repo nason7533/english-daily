@@ -70,7 +70,7 @@ function showNoNew(message = '今天暫時沒有新的未讀文章，稍後再�
   $('#title').textContent = '今天暫無新文章';
   $('#zhTitle').textContent = '沒有重播舊文';
   $('#dek').textContent = message;
-  $('#story').textContent = '新文章會在 VOA Learning English 發布後自動加入。';
+  $('#story').textContent = '新文章會從多個英語新聞來源中自動挑選。';
   $('#issue').textContent = '等待新稿';
 }
 
@@ -98,16 +98,15 @@ async function loadDaily() {
     const words = lesson.paras.reduce((total, paragraph) => total + paragraph[0].split(/\s+/).length, 0);
     $('#minutes').textContent = `${Math.max(3, Math.ceil(words / 130))} MIN READ`;
     const sourceUrl = new URL(data.url);
-    if (sourceUrl.hostname === 'learningenglish.voanews.com') {
-      $('#sourceLink').href = sourceUrl.href;
-      $('#sourceLink').classList.remove('hidden');
-    }
+    $('#sourceLink').href = sourceUrl.href;
+    $('#sourceLink').textContent = `閱讀 ${data.source || '原文'} ↗`;
+    $('#sourceLink').classList.remove('hidden');
     ['#articleControls', '.vocab-head', '#vocab', '.quiz'].forEach((selector) => $(selector).classList.remove('hidden'));
     renderStory();
     renderVocab();
     renderQuiz();
   } catch {
-    showNoNew('每日新聞服務尚未連線。請稍後重試，或查看 VOA 原文入口。');
+    showNoNew('每日新聞服務尚未連線。請稍後重試，或查看下方新聞來源。');
   }
 }
 

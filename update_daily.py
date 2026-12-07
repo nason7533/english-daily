@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch one new VOA Learning English story and prepare a bilingual daily lesson."""
+"""Fetch one new learning-friendly news story and prepare a bilingual lesson."""
 from __future__ import annotations
 
 import html
@@ -16,11 +16,24 @@ from html.parser import HTMLParser
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parent
 DATA = ROOT
 CURRENT = DATA / "current.json"
 SEEN = DATA / "seen.json"
-FEED = "https://learningenglish.voanews.com/api/zkm-ql-vomx-tpej-rqi"
+SOURCES = [
+    {
+        "name": "VOA Learning English · As It Is",
+        "feed": "https://learningenglish.voanews.com/api/zkm-ql-vomx-tpej-rqi",
+        "hosts": ("learningenglish.voanews.com",),
+        "kind": "full-article",
+    },
+    {
+        "name": "BBC News · World",
+        "feed": "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "hosts": ("bbc.com", "bbc.co.uk"),
+        "kind": "rss-summary",
+    },
+]
 TZ = ZoneInfo("Asia/Taipei")
 MAX_TRANSLATION_CHARS = 4000  # Keep room below MyMemory's anonymous daily limit.
 HEADERS = {"User-Agent": "EnglishDailyReader/1.0 (personal learning project)"}
@@ -83,16 +96,17 @@ def read_json(path: Path, default):
         return default
 
 
-def rss_items() -> list[dict[str, str]]:
-    root = ET.fromstring(get(FEED))
+def rss_items(source: dict[str, str]) -> list[dict[str, str]]:
+    root = ET.fromstring(get(source["feed"]))
     items = []
     for item in root.findall(".//item"):
         def val(name: str) -> str:
             node = item.find(name)
-            return clean_text("" if node is None or node.text is None else node.text)
+            return clean_text("" if node is None else " ".join(node.itertext()))
         link = val("link")
-        if link.startswith("https://") and urllib.parse.urlparse(link).hostname == "learningenglish.voanews.com":
-            items.append({"title": val("title"), "link": link, "summary": val("description"), "published": val("pubDate")})
+        hostname = urllib.parse.urlparse(link).hostname or ""
+        if link.startswith("https://") and any(hostname == host or hostname.endswith("." + host) for host in source["hosts"]):
+            items.append({"title": val("title"), "link": link, "summary": val("description"), "published": val("pubDate"), "source": source["name"], "kind": source["kind"]})
     return items
 
 
@@ -179,13 +193,18 @@ def main() -> None:
     if current.get("status") == "published" and current.get("checkedOn") == today:
         return
 
-    candidates = rss_items()
+    # Alternate the first source daily so the site does not stay on one publisher
+    # while that feed continues to publish new stories.
+    ordered_sources = SOURCES if datetime.now(TZ).timetuple().tm_yday % 2 == 0 else list(reversed(SOURCES))
+    candidates = [item for source in ordered_sources for item in rss_items(source)]
     chosen = None
     body: list[str] = []
     for item in candidates:
         if item["link"] in seen:
             continue
-        paragraphs = story_paragraphs(item["link"])
+        # BBC RSS provides a short news summary; link readers to BBC for the full story.
+        paragraphs = story_paragraphs(item["link"]) if item["kind"] == "full-article" else [item["summary"]]
+        paragraphs = [p for p in paragraphs if len(p) > 35]
         if not paragraphs:
             continue
         full_text = " ".join(paragraphs)
@@ -216,7 +235,7 @@ def main() -> None:
     article = {
         "status": "published", "checkedOn": today, "title": chosen["title"], "titleZh": title_zh,
         "summary": summary, "summaryZh": translated_summary, "url": chosen["link"],
-        "published": chosen["published"], "source": "VOA Learning English · As It Is",
+        "published": chosen["published"], "source": chosen["source"], "contentType": chosen["kind"],
         "paragraphs": bilingual, "words": words, "questions": quiz(words, chosen["title"]),
     }
     CURRENT.write_text(json.dumps(article, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
