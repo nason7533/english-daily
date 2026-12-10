@@ -1,67 +1,72 @@
 {
   "status": "published",
-  "checkedOn": "2026-12-09",
-  "title": "World on borrowed time with AI safety, Microsoft warns",
-  "titleZh": "微軟警告：在 AI 安全議題上，世界正處於岌岌可危的狀態",
-  "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-  "summaryZh": "微軟總裁布萊德·史密斯 (Brad Smith) 表示，世界不應該等到「真正災難性的事情」發生才採取行動。",
-  "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-  "published": "Tue, 08 Dec 2026 17:47:05 GMT",
+  "checkedOn": "2026-12-10",
+  "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+  "titleZh": "以色列的艾森科特 (Eisenkot) 在與極端正統派政黨達成協議後，於投票前擴大聯合政府。",
+  "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+  "summaryZh": "反對黨領袖需要獲得目前排定於週四舉行的信任投票中獲得簡單多數票，才能接替總理班傑明·納坦雅胡 (Benjamin Netanyahu)。",
+  "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+  "published": "Wed, 09 Dec 2026 21:41:34 GMT",
   "source": "BBC News · World",
   "contentType": "rss-summary",
   "paragraphs": [
     {
-      "en": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "zh": "微軟總裁布萊德·史密斯 (Brad Smith) 表示，世界不應該等到「真正災難性的事情」發生才採取行動。"
+      "en": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+      "zh": "反對黨領袖需要在目前定於週四舉行的信任投票中獲得簡單多數票，才能接替總理班傑明·尼坦雅胡 (Benjamin Netanyahu)。"
     }
   ],
   "words": [
     {
-      "word": "catastrophic",
-      "meaning": "災難性的",
-      "example": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
+      "word": "confidence",
+      "meaning": "信賴度",
+      "example": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu."
     },
     {
-      "word": "president",
-      "meaning": "總統",
-      "example": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
+      "word": "opposition",
+      "meaning": "反对党",
+      "example": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu."
     },
     {
-      "word": "something",
-      "meaning": "一些東西。",
-      "example": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
+      "word": "currently",
+      "meaning": "目前的:",
+      "example": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu."
     },
     {
-      "word": "acting",
-      "meaning": "擔任",
-      "example": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
+      "word": "scheduled",
+      "meaning": "已排程",
+      "example": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu."
+    },
+    {
+      "word": "majority",
+      "meaning": "多數",
+      "example": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu."
     }
   ],
   "questions": [
     {
-      "question": "在文章中，‘catastrophic’ 最接近哪個意思？",
+      "question": "在文章中，‘confidence’ 最接近哪個意思？",
       "options": [
-        "一些東西。",
-        "總統",
-        "災難性的"
-      ],
-      "answer": 2
-    },
-    {
-      "question": "在文章中，‘president’ 最接近哪個意思？",
-      "options": [
-        "一些東西。",
-        "總統",
-        "災難性的"
+        "反对党",
+        "信賴度",
+        "目前的:"
       ],
       "answer": 1
     },
     {
-      "question": "在文章中，‘something’ 最接近哪個意思？",
+      "question": "在文章中，‘opposition’ 最接近哪個意思？",
       "options": [
-        "災難性的",
-        "一些東西。",
-        "總統"
+        "信賴度",
+        "反对党",
+        "目前的:"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "在文章中，‘currently’ 最接近哪個意思？",
+      "options": [
+        "信賴度",
+        "目前的:",
+        "反对党"
       ],
       "answer": 1
     }
