@@ -1,72 +1,72 @@
 {
   "status": "published",
-  "checkedOn": "2026-12-10",
-  "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-  "titleZh": "以色列的艾森科特 (Eisenkot) 在與極端正統派政黨達成協議後，於投票前擴大聯合政府。",
-  "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
-  "summaryZh": "反對黨領袖需要獲得目前排定於週四舉行的信任投票中獲得簡單多數票，才能接替總理班傑明·納坦雅胡 (Benjamin Netanyahu)。",
-  "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-  "published": "Wed, 09 Dec 2026 21:41:34 GMT",
+  "checkedOn": "2026-12-11",
+  "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+  "titleZh": "加迪·艾森科特 (Gadi Eisenkot) 贏得信任投票，內塔尼亞胡 (Netanyahu) 被迫下台，不再擔任以色列總理。",
+  "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+  "summaryZh": "這位前軍事首長在接替以色列任期最長的總理後，誓言要「改變」該國的發展方向。",
+  "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+  "published": "Fri, 11 Dec 2026 00:11:25 GMT",
   "source": "BBC News · World",
   "contentType": "rss-summary",
   "paragraphs": [
     {
-      "en": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
-      "zh": "反對黨領袖需要在目前定於週四舉行的信任投票中獲得簡單多數票，才能接替總理班傑明·尼坦雅胡 (Benjamin Netanyahu)。"
+      "en": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+      "zh": "這位前軍事首長在接替以色列任期最長的總理後，誓言要「改變」該國的發展方向。"
     }
   ],
   "words": [
     {
-      "word": "confidence",
-      "meaning": "信賴度",
-      "example": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu."
+      "word": "longest-serving",
+      "meaning": "任期最長的",
+      "example": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister."
     },
     {
-      "word": "opposition",
-      "meaning": "反对党",
-      "example": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu."
+      "word": "replacing",
+      "meaning": "正在替換...",
+      "example": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister."
     },
     {
-      "word": "currently",
-      "meaning": "目前的:",
-      "example": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu."
+      "word": "military",
+      "meaning": "軍事",
+      "example": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister."
     },
     {
-      "word": "scheduled",
-      "meaning": "已排程",
-      "example": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu."
+      "word": "minister",
+      "meaning": "部長",
+      "example": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister."
     },
     {
-      "word": "majority",
-      "meaning": "多數",
-      "example": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu."
+      "word": "country",
+      "meaning": "國家",
+      "example": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister."
     }
   ],
   "questions": [
     {
-      "question": "在文章中，‘confidence’ 最接近哪個意思？",
+      "question": "在文章中，‘longest-serving’ 最接近哪個意思？",
       "options": [
-        "反对党",
-        "信賴度",
-        "目前的:"
+        "任期最長的",
+        "正在替換...",
+        "軍事"
       ],
-      "answer": 1
+      "answer": 0
     },
     {
-      "question": "在文章中，‘opposition’ 最接近哪個意思？",
+      "question": "在文章中，‘replacing’ 最接近哪個意思？",
       "options": [
-        "信賴度",
-        "反对党",
-        "目前的:"
+        "正在替換...",
+        "任期最長的",
+        "軍事"
       ],
-      "answer": 1
+      "answer": 0
     },
     {
-      "question": "在文章中，‘currently’ 最接近哪個意思？",
+      "question": "在文章中，‘military’ 最接近哪個意思？",
       "options": [
-        "信賴度",
-        "目前的:",
-        "反对党"
+        "任期最長的",
+        "軍事",
+        "正在替換..."
       ],
       "answer": 1
     }
