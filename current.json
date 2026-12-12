@@ -1,5 +1,74 @@
 {
-  "status": "no-new",
+  "status": "published",
   "checkedOn": "2026-12-12",
-  "reason": "translation-unavailable"
+  "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+  "titleZh": "「這是一場災難」：塞爾維亞爆炸物工廠發生爆炸的瞬間",
+  "summary": "A number of people are dead and hundreds injured, local officials say.",
+  "summaryZh": "當地官員表示，有數人死亡，數百人受傷。",
+  "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+  "published": "Sat, 12 Dec 2026 11:33:13 GMT",
+  "source": "BBC News · World",
+  "contentType": "rss-summary",
+  "paragraphs": [
+    {
+      "en": "A number of people are dead and hundreds injured, local officials say.",
+      "zh": "當地官員表示，有數人死亡，數百人受傷。"
+    }
+  ],
+  "words": [
+    {
+      "word": "officials",
+      "meaning": "官員",
+      "example": "A number of people are dead and hundreds injured, local officials say."
+    },
+    {
+      "word": "hundreds",
+      "meaning": "數百",
+      "example": "A number of people are dead and hundreds injured, local officials say."
+    },
+    {
+      "word": "injured",
+      "meaning": "創傷",
+      "example": "A number of people are dead and hundreds injured, local officials say."
+    },
+    {
+      "word": "number",
+      "meaning": "編號",
+      "example": "A number of people are dead and hundreds injured, local officials say."
+    },
+    {
+      "word": "people",
+      "meaning": "人",
+      "example": "A number of people are dead and hundreds injured, local officials say."
+    }
+  ],
+  "questions": [
+    {
+      "question": "在文章中，‘officials’ 最接近哪個意思？",
+      "options": [
+        "創傷",
+        "官員",
+        "數百"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "在文章中，‘hundreds’ 最接近哪個意思？",
+      "options": [
+        "官員",
+        "數百",
+        "創傷"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "在文章中，‘injured’ 最接近哪個意思？",
+      "options": [
+        "創傷",
+        "數百",
+        "官員"
+      ],
+      "answer": 0
+    }
+  ]
 }
