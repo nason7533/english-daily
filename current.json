@@ -1,74 +1,74 @@
 {
   "status": "published",
-  "checkedOn": "2026-12-13",
-  "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-  "titleZh": "塞爾維亞爆炸物工廠爆炸，造成 11 人死亡，1,700 多人受傷",
-  "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
-  "summaryZh": "該國地震調查局表示，該地區在 15 分鐘內記錄到 10 多次爆炸。",
-  "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-  "published": "Sat, 12 Dec 2026 21:08:28 GMT",
+  "checkedOn": "2026-12-14",
+  "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+  "titleZh": "塞爾維亞爆炸事件死亡人數增至 14 人，數千人仍流離失所",
+  "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+  "summaryZh": "巴里奇 (Barič) 爆炸事件造成 1,700 多人受傷，其原因仍不明，官員已警告民眾勿妄加揣測。",
+  "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+  "published": "Sun, 13 Dec 2026 20:59:41 GMT",
   "source": "BBC News · World",
   "contentType": "rss-summary",
   "paragraphs": [
     {
-      "en": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
-      "zh": "該國地震調查局表示，該地區在 15 分鐘內記錄到超過 10 次爆炸。"
+      "en": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+      "zh": "巴里奇 (Barič) 爆炸事件造成超過 1,700 人受傷，其原因仍不明，官員已警告民眾勿妄加揣測。"
     }
   ],
   "words": [
     {
-      "word": "detonations",
-      "meaning": "爆炸",
-      "example": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area."
+      "word": "speculation",
+      "meaning": "投機",
+      "example": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation."
     },
     {
-      "word": "country's",
-      "meaning": "該國的",
-      "example": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area."
+      "word": "officials",
+      "meaning": "官員",
+      "example": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation."
     },
     {
-      "word": "recorded",
-      "meaning": "已記錄",
-      "example": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area."
+      "word": "injured",
+      "meaning": "創傷",
+      "example": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation."
     },
     {
-      "word": "minute",
-      "meaning": "分",
-      "example": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area."
+      "word": "remains",
+      "meaning": "剩餘",
+      "example": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation."
     },
     {
-      "word": "within",
-      "meaning": "之中",
-      "example": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area."
+      "word": "unclear",
+      "meaning": "<g id=\"2\">聼</g><g id=\"3\">不清楚</g>）？",
+      "example": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation."
     }
   ],
   "questions": [
     {
-      "question": "在文章中，‘detonations’ 最接近哪個意思？",
+      "question": "在文章中，‘speculation’ 最接近哪個意思？",
       "options": [
-        "已記錄",
-        "該國的",
-        "爆炸"
-      ],
-      "answer": 2
-    },
-    {
-      "question": "在文章中，‘country's’ 最接近哪個意思？",
-      "options": [
-        "該國的",
-        "爆炸",
-        "已記錄"
+        "投機",
+        "創傷",
+        "官員"
       ],
       "answer": 0
     },
     {
-      "question": "在文章中，‘recorded’ 最接近哪個意思？",
+      "question": "在文章中，‘officials’ 最接近哪個意思？",
       "options": [
-        "爆炸",
-        "該國的",
-        "已記錄"
+        "官員",
+        "投機",
+        "創傷"
       ],
-      "answer": 2
+      "answer": 0
+    },
+    {
+      "question": "在文章中，‘injured’ 最接近哪個意思？",
+      "options": [
+        "投機",
+        "創傷",
+        "官員"
+      ],
+      "answer": 1
     }
   ]
 }
