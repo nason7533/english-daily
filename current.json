@@ -1,62 +1,72 @@
 {
   "status": "published",
-  "checkedOn": "2026-12-15",
-  "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-  "titleZh": "在普丁向 G20 致詞後，川普表示結束烏克蘭戰爭「需要雙方共同努力」。",
-  "summary": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
-  "summaryZh": "週二是邁阿密會談的最後一天，之後 G20 主席國將移交給英國，由其主辦明年的峰會。",
-  "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-  "published": "Tue, 15 Dec 2026 04:15:13 GMT",
+  "checkedOn": "2026-12-16",
+  "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+  "titleZh": "川普與習近平今年第四次會面，有哪些利害關係？",
+  "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+  "summaryZh": "隨著他們準備在今年第四次、也是最後一次會面，兩國關係面臨多項障礙。",
+  "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+  "published": "Tue, 15 Dec 2026 08:47:52 GMT",
   "source": "BBC News · World",
   "contentType": "rss-summary",
   "paragraphs": [
     {
-      "en": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
-      "zh": "週二是邁阿密會談的最後一天，之後 G20 主席國將移交給英國，由其主辦明年的峰會。"
+      "en": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+      "zh": "隨著他們準備今年第四次也是最後一次會面，兩國關係面臨多項障礙。"
     }
   ],
   "words": [
     {
-      "word": "presidency",
-      "meaning": "主席團",
-      "example": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event."
+      "word": "relationship",
+      "meaning": "關聯性",
+      "example": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year."
     },
     {
-      "word": "handed",
-      "meaning": "利手",
-      "example": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event."
+      "word": "hurdles",
+      "meaning": "體操運動員",
+      "example": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year."
     },
     {
-      "word": "year's",
-      "meaning": "年",
-      "example": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event."
+      "word": "prepare",
+      "meaning": "準備",
+      "example": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year."
+    },
+    {
+      "word": "several",
+      "meaning": "若干",
+      "example": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year."
+    },
+    {
+      "word": "fourth",
+      "meaning": "第四",
+      "example": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year."
     }
   ],
   "questions": [
     {
-      "question": "在文章中，‘presidency’ 最接近哪個意思？",
+      "question": "在文章中，‘relationship’ 最接近哪個意思？",
       "options": [
-        "利手",
-        "年",
-        "主席團"
-      ],
-      "answer": 2
-    },
-    {
-      "question": "在文章中，‘handed’ 最接近哪個意思？",
-      "options": [
-        "利手",
-        "主席團",
-        "年"
+        "關聯性",
+        "體操運動員",
+        "準備"
       ],
       "answer": 0
     },
     {
-      "question": "在文章中，‘year's’ 最接近哪個意思？",
+      "question": "在文章中，‘hurdles’ 最接近哪個意思？",
       "options": [
-        "年",
-        "主席團",
-        "利手"
+        "關聯性",
+        "體操運動員",
+        "準備"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "在文章中，‘prepare’ 最接近哪個意思？",
+      "options": [
+        "準備",
+        "體操運動員",
+        "關聯性"
       ],
       "answer": 0
     }
