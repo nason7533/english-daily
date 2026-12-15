@@ -1,74 +1,64 @@
 {
   "status": "published",
-  "checkedOn": "2026-12-14",
-  "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-  "titleZh": "塞爾維亞爆炸事件死亡人數增至 14 人，數千人仍流離失所",
-  "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
-  "summaryZh": "巴里奇 (Barič) 爆炸事件造成 1,700 多人受傷，其原因仍不明，官員已警告民眾勿妄加揣測。",
-  "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-  "published": "Sun, 13 Dec 2026 20:59:41 GMT",
+  "checkedOn": "2026-12-15",
+  "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+  "titleZh": "在普丁向 G20 致詞後，川普表示結束烏克蘭戰爭「需要雙方共同努力」。",
+  "summary": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
+  "summaryZh": "週二是邁阿密會談的最後一天，之後 G20 主席國將移交給英國，由其主辦明年的峰會。",
+  "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+  "published": "Tue, 15 Dec 2026 04:15:13 GMT",
   "source": "BBC News · World",
   "contentType": "rss-summary",
   "paragraphs": [
     {
-      "en": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
-      "zh": "巴里奇 (Barič) 爆炸事件造成超過 1,700 人受傷，其原因仍不明，官員已警告民眾勿妄加揣測。"
+      "en": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
+      "zh": "週二是邁阿密會談的最後一天，之後 G20 主席國將移交給英國，由其主辦明年的峰會。"
     }
   ],
   "words": [
     {
-      "word": "speculation",
-      "meaning": "投機",
-      "example": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation."
+      "word": "presidency",
+      "meaning": "主席團",
+      "example": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event."
     },
     {
-      "word": "officials",
-      "meaning": "官員",
-      "example": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation."
+      "word": "handed",
+      "meaning": "利手",
+      "example": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event."
     },
     {
-      "word": "injured",
-      "meaning": "創傷",
-      "example": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation."
-    },
-    {
-      "word": "remains",
-      "meaning": "剩餘",
-      "example": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation."
-    },
-    {
-      "word": "unclear",
-      "meaning": "<g id=\"2\">聼</g><g id=\"3\">不清楚</g>）？",
-      "example": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation."
+      "word": "year's",
+      "meaning": "年",
+      "example": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event."
     }
   ],
   "questions": [
     {
-      "question": "在文章中，‘speculation’ 最接近哪個意思？",
+      "question": "在文章中，‘presidency’ 最接近哪個意思？",
       "options": [
-        "投機",
-        "創傷",
-        "官員"
+        "利手",
+        "年",
+        "主席團"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "在文章中，‘handed’ 最接近哪個意思？",
+      "options": [
+        "利手",
+        "主席團",
+        "年"
       ],
       "answer": 0
     },
     {
-      "question": "在文章中，‘officials’ 最接近哪個意思？",
+      "question": "在文章中，‘year's’ 最接近哪個意思？",
       "options": [
-        "官員",
-        "投機",
-        "創傷"
+        "年",
+        "主席團",
+        "利手"
       ],
       "answer": 0
-    },
-    {
-      "question": "在文章中，‘injured’ 最接近哪個意思？",
-      "options": [
-        "投機",
-        "創傷",
-        "官員"
-      ],
-      "answer": 1
     }
   ]
 }
