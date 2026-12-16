@@ -1,74 +1,74 @@
 {
   "status": "published",
-  "checkedOn": "2026-12-16",
-  "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-  "titleZh": "川普與習近平今年第四次會面，有哪些利害關係？",
-  "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-  "summaryZh": "隨著他們準備在今年第四次、也是最後一次會面，兩國關係面臨多項障礙。",
-  "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-  "published": "Tue, 15 Dec 2026 08:47:52 GMT",
+  "checkedOn": "2026-12-17",
+  "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+  "titleZh": "尼泊爾表示，三名聯合國維和人員在敘利亞南部被以色列砲火擊斃。",
+  "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+  "summaryZh": "以色列軍方表示，尼泊爾維和人員是在砲火「誤擊」戈蘭高地聯合國陣地時喪生的。",
+  "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+  "published": "Wed, 16 Dec 2026 19:24:43 GMT",
   "source": "BBC News · World",
   "contentType": "rss-summary",
   "paragraphs": [
     {
-      "en": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-      "zh": "隨著他們準備今年第四次也是最後一次會面，兩國關係面臨多項障礙。"
+      "en": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "zh": "以色列軍方表示，尼泊爾維和人員是在砲火「誤中」戈蘭高地 (Golan Heights) 的聯合國陣地時喪生的。"
     }
   ],
   "words": [
     {
-      "word": "relationship",
-      "meaning": "關聯性",
-      "example": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year."
+      "word": "inadvertently",
+      "meaning": "unintentionally /unwittingly 無心",
+      "example": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
     },
     {
-      "word": "hurdles",
-      "meaning": "體操運動員",
-      "example": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year."
+      "word": "peacekeepers",
+      "meaning": "維和人員",
+      "example": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
     },
     {
-      "word": "prepare",
-      "meaning": "準備",
-      "example": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year."
+      "word": "artillery",
+      "meaning": "火炮",
+      "example": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
     },
     {
-      "word": "several",
-      "meaning": "若干",
-      "example": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year."
+      "word": "military",
+      "meaning": "軍事",
+      "example": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
     },
     {
-      "word": "fourth",
-      "meaning": "第四",
-      "example": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year."
+      "word": "position",
+      "meaning": "職位",
+      "example": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
     }
   ],
   "questions": [
     {
-      "question": "在文章中，‘relationship’ 最接近哪個意思？",
+      "question": "在文章中，‘inadvertently’ 最接近哪個意思？",
       "options": [
-        "關聯性",
-        "體操運動員",
-        "準備"
+        "unintentionally /unwittingly 無心",
+        "火炮",
+        "維和人員"
       ],
       "answer": 0
     },
     {
-      "question": "在文章中，‘hurdles’ 最接近哪個意思？",
+      "question": "在文章中，‘peacekeepers’ 最接近哪個意思？",
       "options": [
-        "關聯性",
-        "體操運動員",
-        "準備"
+        "unintentionally /unwittingly 無心",
+        "維和人員",
+        "火炮"
       ],
       "answer": 1
     },
     {
-      "question": "在文章中，‘prepare’ 最接近哪個意思？",
+      "question": "在文章中，‘artillery’ 最接近哪個意思？",
       "options": [
-        "準備",
-        "體操運動員",
-        "關聯性"
+        "維和人員",
+        "unintentionally /unwittingly 無心",
+        "火炮"
       ],
-      "answer": 0
+      "answer": 2
     }
   ]
 }
