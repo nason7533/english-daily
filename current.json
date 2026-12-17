@@ -1,72 +1,72 @@
 {
   "status": "published",
-  "checkedOn": "2026-12-17",
-  "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
-  "titleZh": "尼泊爾表示，三名聯合國維和人員在敘利亞南部被以色列砲火擊斃。",
-  "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-  "summaryZh": "以色列軍方表示，尼泊爾維和人員是在砲火「誤擊」戈蘭高地聯合國陣地時喪生的。",
-  "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-  "published": "Wed, 16 Dec 2026 19:24:43 GMT",
+  "checkedOn": "2026-12-18",
+  "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+  "titleZh": "莎拉·杜特蒂 (Sara Duterte) 被罷免菲律賓副總統職務，並被禁止從政",
+  "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+  "summaryZh": "參議院彈劾法庭裁定這位 48 歲的議員犯有不明財產罪。",
+  "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+  "published": "Thu, 17 Dec 2026 11:20:14 GMT",
   "source": "BBC News · World",
   "contentType": "rss-summary",
   "paragraphs": [
     {
-      "en": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "zh": "以色列軍方表示，尼泊爾維和人員是在砲火「誤中」戈蘭高地 (Golan Heights) 的聯合國陣地時喪生的。"
+      "en": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+      "zh": "參議院彈劾法庭裁定這位 48 歲的議員犯有不明財產罪。"
     }
   ],
   "words": [
     {
-      "word": "inadvertently",
-      "meaning": "unintentionally /unwittingly 無心",
-      "example": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
+      "word": "impeachment",
+      "meaning": "彈劾",
+      "example": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
     },
     {
-      "word": "peacekeepers",
-      "meaning": "維和人員",
-      "example": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
+      "word": "unexplained",
+      "meaning": "原因不明",
+      "example": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
     },
     {
-      "word": "artillery",
-      "meaning": "火炮",
-      "example": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
+      "word": "convicts",
+      "meaning": "罪犯",
+      "example": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
     },
     {
-      "word": "military",
-      "meaning": "軍事",
-      "example": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
+      "word": "year-old",
+      "meaning": "歲",
+      "example": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
     },
     {
-      "word": "position",
-      "meaning": "職位",
-      "example": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
+      "word": "wealth",
+      "meaning": "財富",
+      "example": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
     }
   ],
   "questions": [
     {
-      "question": "在文章中，‘inadvertently’ 最接近哪個意思？",
+      "question": "在文章中，‘impeachment’ 最接近哪個意思？",
       "options": [
-        "unintentionally /unwittingly 無心",
-        "火炮",
-        "維和人員"
-      ],
-      "answer": 0
-    },
-    {
-      "question": "在文章中，‘peacekeepers’ 最接近哪個意思？",
-      "options": [
-        "unintentionally /unwittingly 無心",
-        "維和人員",
-        "火炮"
+        "原因不明",
+        "彈劾",
+        "罪犯"
       ],
       "answer": 1
     },
     {
-      "question": "在文章中，‘artillery’ 最接近哪個意思？",
+      "question": "在文章中，‘unexplained’ 最接近哪個意思？",
       "options": [
-        "維和人員",
-        "unintentionally /unwittingly 無心",
-        "火炮"
+        "彈劾",
+        "原因不明",
+        "罪犯"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "在文章中，‘convicts’ 最接近哪個意思？",
+      "options": [
+        "原因不明",
+        "彈劾",
+        "罪犯"
       ],
       "answer": 2
     }
