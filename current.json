@@ -1,72 +1,72 @@
 {
   "status": "published",
-  "checkedOn": "2026-12-18",
-  "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-  "titleZh": "莎拉·杜特蒂 (Sara Duterte) 被罷免菲律賓副總統職務，並被禁止從政",
-  "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-  "summaryZh": "參議院彈劾法庭裁定這位 48 歲的議員犯有不明財產罪。",
-  "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-  "published": "Thu, 17 Dec 2026 11:20:14 GMT",
+  "checkedOn": "2026-12-19",
+  "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+  "titleZh": "俄羅斯表示，烏克蘭攻擊了通往克里米亞的俄羅斯大橋。",
+  "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+  "summaryZh": "俄羅斯交通部表示，火車服務已暫時停駛，但損害程度尚不清楚。",
+  "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+  "published": "Fri, 18 Dec 2026 15:16:26 GMT",
   "source": "BBC News · World",
   "contentType": "rss-summary",
   "paragraphs": [
     {
-      "en": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-      "zh": "參議院彈劾法庭裁定這位 48 歲的議員犯有不明財產罪。"
+      "en": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "zh": "俄羅斯交通部表示，火車服務已暫時停駛，但損害程度尚不清楚。"
     }
   ],
   "words": [
     {
-      "word": "impeachment",
-      "meaning": "彈劾",
-      "example": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
+      "word": "temporarily",
+      "meaning": "暫時",
+      "example": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
     },
     {
-      "word": "unexplained",
-      "meaning": "原因不明",
-      "example": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
+      "word": "suspended",
+      "meaning": "暫停",
+      "example": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
     },
     {
-      "word": "convicts",
-      "meaning": "罪犯",
-      "example": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
+      "word": "transport",
+      "meaning": "運輸",
+      "example": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
     },
     {
-      "word": "year-old",
-      "meaning": "歲",
-      "example": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
+      "word": "ministry",
+      "meaning": "部)",
+      "example": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
     },
     {
-      "word": "wealth",
-      "meaning": "財富",
-      "example": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
+      "word": "services",
+      "meaning": "服務",
+      "example": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
     }
   ],
   "questions": [
     {
-      "question": "在文章中，‘impeachment’ 最接近哪個意思？",
+      "question": "在文章中，‘temporarily’ 最接近哪個意思？",
       "options": [
-        "原因不明",
-        "彈劾",
-        "罪犯"
+        "暫時",
+        "運輸",
+        "暫停"
       ],
-      "answer": 1
+      "answer": 0
     },
     {
-      "question": "在文章中，‘unexplained’ 最接近哪個意思？",
+      "question": "在文章中，‘suspended’ 最接近哪個意思？",
       "options": [
-        "彈劾",
-        "原因不明",
-        "罪犯"
+        "暫停",
+        "運輸",
+        "暫時"
       ],
-      "answer": 1
+      "answer": 0
     },
     {
-      "question": "在文章中，‘convicts’ 最接近哪個意思？",
+      "question": "在文章中，‘transport’ 最接近哪個意思？",
       "options": [
-        "原因不明",
-        "彈劾",
-        "罪犯"
+        "暫時",
+        "暫停",
+        "運輸"
       ],
       "answer": 2
     }
