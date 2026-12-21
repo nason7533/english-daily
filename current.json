@@ -1,72 +1,62 @@
 {
   "status": "published",
-  "checkedOn": "2026-12-21",
-  "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-  "titleZh": "烏克蘭表示，普丁的克里米亞大橋遭到新一波攻擊，導致鐵路交通中斷。",
-  "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-  "summaryZh": "由於官員正在檢查橋樑結構是否有損壞，因此已暫停橋樑的通行服務。",
-  "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-  "published": "Sun, 20 Dec 2026 22:19:15 GMT",
+  "checkedOn": "2026-12-22",
+  "title": "China vows measures against US laws to restrict AI chip exports",
+  "titleZh": "中國誓言採取措施，對抗美國限制人工智慧晶片出口的法律",
+  "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+  "summaryZh": "在此之前，Nvidia 的黃仁勳在國會受到質詢，被問及他是否知道晶片正被走私到中國。",
+  "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+  "published": "Mon, 21 Dec 2026 15:54:41 GMT",
   "source": "BBC News · World",
   "contentType": "rss-summary",
   "paragraphs": [
     {
-      "en": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "zh": "在官員檢查橋樑結構是否有損壞期間，橋樑的通行服務已暫停。"
+      "en": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "zh": "在此之前，Nvidia 的黃仁勳 (Jensen Huang) 在國會受到質詢，被問及他是否知道晶片正被走私到中國。"
     }
   ],
   "words": [
     {
-      "word": "officials",
-      "meaning": "官員",
-      "example": "Services across the bridge have been suspended as officials inspect the structure for damage."
+      "word": "smuggled",
+      "meaning": "走私",
+      "example": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
     },
     {
-      "word": "structure",
-      "meaning": "結構",
-      "example": "Services across the bridge have been suspended as officials inspect the structure for damage."
+      "word": "grilled",
+      "meaning": "烤",
+      "example": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
     },
     {
-      "word": "suspended",
-      "meaning": "暫停",
-      "example": "Services across the bridge have been suspended as officials inspect the structure for damage."
-    },
-    {
-      "word": "inspect",
-      "meaning": "視察",
-      "example": "Services across the bridge have been suspended as officials inspect the structure for damage."
-    },
-    {
-      "word": "across",
-      "meaning": "橫跨",
-      "example": "Services across the bridge have been suspended as officials inspect the structure for damage."
+      "word": "whether",
+      "meaning": "天气",
+      "example": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
     }
   ],
   "questions": [
     {
-      "question": "在文章中，‘officials’ 最接近哪個意思？",
+      "question": "在文章中，‘smuggled’ 最接近哪個意思？",
       "options": [
-        "暫停",
-        "結構",
-        "官員"
+        "走私",
+        "烤",
+        "天气"
       ],
-      "answer": 2
+      "answer": 0
     },
     {
-      "question": "在文章中，‘structure’ 最接近哪個意思？",
+      "question": "在文章中，‘grilled’ 最接近哪個意思？",
       "options": [
-        "暫停",
-        "結構",
-        "官員"
+        "走私",
+        "烤",
+        "天气"
       ],
       "answer": 1
     },
     {
-      "question": "在文章中，‘suspended’ 最接近哪個意思？",
+      "question": "在文章中，‘whether’ 最接近哪個意思？",
       "options": [
-        "暫停",
-        "結構",
-        "官員"
+        "天气",
+        "走私",
+        "烤"
       ],
       "answer": 0
     }
