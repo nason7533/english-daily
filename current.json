@@ -1,69 +1,74 @@
 {
   "status": "published",
-  "checkedOn": "2026-12-20",
-  "title": "Police officers injured as Israel anti-government protests turn violent",
-  "titleZh": "以色列反政府抗議演變為暴力衝突，導致多名員警受傷",
-  "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-  "summaryZh": "在以色列前總理班傑明·納坦雅胡 (Benjamin Netanyahu) 的號召下，數千人走上特拉維夫街頭。",
-  "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-  "published": "Sun, 20 Dec 2026 00:05:23 GMT",
+  "checkedOn": "2026-12-21",
+  "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+  "titleZh": "烏克蘭表示，普丁的克里米亞大橋遭到新一波攻擊，導致鐵路交通中斷。",
+  "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+  "summaryZh": "由於官員正在檢查橋樑結構是否有損壞，因此已暫停橋樑的通行服務。",
+  "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+  "published": "Sun, 20 Dec 2026 22:19:15 GMT",
   "source": "BBC News · World",
   "contentType": "rss-summary",
   "paragraphs": [
     {
-      "en": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "zh": "在前總理班傑明·尼坦雅胡 (Benjamin Netanyahu) 的號召下，數千人走上特拉維夫的街頭。"
+      "en": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "zh": "在官員檢查橋樑結構是否有損壞期間，橋樑的通行服務已暫停。"
     }
   ],
   "words": [
     {
-      "word": "following",
-      "meaning": "關注中",
-      "example": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+      "word": "officials",
+      "meaning": "官員",
+      "example": "Services across the bridge have been suspended as officials inspect the structure for damage."
     },
     {
-      "word": "minister",
-      "meaning": "部長",
-      "example": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+      "word": "structure",
+      "meaning": "結構",
+      "example": "Services across the bridge have been suspended as officials inspect the structure for damage."
     },
     {
-      "word": "streets",
-      "meaning": "街道",
-      "example": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+      "word": "suspended",
+      "meaning": "暫停",
+      "example": "Services across the bridge have been suspended as officials inspect the structure for damage."
     },
     {
-      "word": "former",
-      "meaning": "前",
-      "example": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+      "word": "inspect",
+      "meaning": "視察",
+      "example": "Services across the bridge have been suspended as officials inspect the structure for damage."
+    },
+    {
+      "word": "across",
+      "meaning": "橫跨",
+      "example": "Services across the bridge have been suspended as officials inspect the structure for damage."
     }
   ],
   "questions": [
     {
-      "question": "在文章中，‘following’ 最接近哪個意思？",
+      "question": "在文章中，‘officials’ 最接近哪個意思？",
       "options": [
-        "關注中",
-        "部長",
-        "街道"
+        "暫停",
+        "結構",
+        "官員"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "在文章中，‘structure’ 最接近哪個意思？",
+      "options": [
+        "暫停",
+        "結構",
+        "官員"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "在文章中，‘suspended’ 最接近哪個意思？",
+      "options": [
+        "暫停",
+        "結構",
+        "官員"
       ],
       "answer": 0
-    },
-    {
-      "question": "在文章中，‘minister’ 最接近哪個意思？",
-      "options": [
-        "關注中",
-        "街道",
-        "部長"
-      ],
-      "answer": 2
-    },
-    {
-      "question": "在文章中，‘streets’ 最接近哪個意思？",
-      "options": [
-        "部長",
-        "關注中",
-        "街道"
-      ],
-      "answer": 2
     }
   ]
 }
