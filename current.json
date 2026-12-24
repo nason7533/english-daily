@@ -1,74 +1,74 @@
 {
   "status": "published",
-  "checkedOn": "2026-12-24",
-  "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-  "titleZh": "隨著聖誕節停火期限的臨近，俄羅斯空襲在烏克蘭造成至少 14 人死亡。",
-  "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-  "summaryZh": "死者包括札波羅熱 (Zaporizhzhia) 的一位母親和她的兩個女兒，而對基輔的持續攻擊導致數千人停電。",
-  "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-  "published": "Wed, 23 Dec 2026 18:43:15 GMT",
+  "checkedOn": "2026-12-25",
+  "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+  "titleZh": "烏克蘭與歐洲盟國呼籲將 48 小時停火延長至 1 月",
+  "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+  "summaryZh": "基輔與英國和法國等幾個國家提議，將目前的停火延長兩週，甚至更長時間。",
+  "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+  "published": "Thu, 24 Dec 2026 13:27:00 GMT",
   "source": "BBC News · World",
   "contentType": "rss-summary",
   "paragraphs": [
     {
-      "en": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "zh": "死者包括札波羅熱 (Zaporizhzhia) 的一位母親和她的兩個女兒，而基輔 (Kyiv) 持續遭到攻擊，導致數千人停電。"
+      "en": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+      "zh": "基輔與英國和法國等幾個國家提議，將目前的停火延長兩週，甚至更長時間。"
     }
   ],
   "words": [
     {
-      "word": "daughters",
-      "meaning": "女兒",
-      "example": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+      "word": "ceasefire",
+      "meaning": "停火",
+      "example": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
     },
     {
-      "word": "sustained",
-      "meaning": "持續的",
-      "example": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
-    },
-    {
-      "word": "thousands",
-      "meaning": "千",
-      "example": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
-    },
-    {
-      "word": "include",
+      "word": "including",
       "meaning": "包括",
-      "example": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+      "example": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
     },
     {
-      "word": "attack",
-      "meaning": "攻擊",
-      "example": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+      "word": "extended",
+      "meaning": "延伸擴充",
+      "example": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+    },
+    {
+      "word": "current",
+      "meaning": "活期",
+      "example": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+    },
+    {
+      "word": "nations",
+      "meaning": "國家",
+      "example": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
     }
   ],
   "questions": [
     {
-      "question": "在文章中，‘daughters’ 最接近哪個意思？",
+      "question": "在文章中，‘ceasefire’ 最接近哪個意思？",
       "options": [
-        "女兒",
-        "千",
-        "持續的"
+        "包括",
+        "延伸擴充",
+        "停火"
       ],
-      "answer": 0
+      "answer": 2
     },
     {
-      "question": "在文章中，‘sustained’ 最接近哪個意思？",
+      "question": "在文章中，‘including’ 最接近哪個意思？",
       "options": [
-        "千",
-        "持續的",
-        "女兒"
+        "停火",
+        "包括",
+        "延伸擴充"
       ],
       "answer": 1
     },
     {
-      "question": "在文章中，‘thousands’ 最接近哪個意思？",
+      "question": "在文章中，‘extended’ 最接近哪個意思？",
       "options": [
-        "持續的",
-        "女兒",
-        "千"
+        "包括",
+        "延伸擴充",
+        "停火"
       ],
-      "answer": 2
+      "answer": 1
     }
   ]
 }
