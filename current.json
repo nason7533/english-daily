@@ -1,5 +1,74 @@
 {
-  "status": "no-new",
+  "status": "published",
   "checkedOn": "2026-12-24",
-  "reason": "translation-unavailable"
+  "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+  "titleZh": "隨著聖誕節停火期限的臨近，俄羅斯空襲在烏克蘭造成至少 14 人死亡。",
+  "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+  "summaryZh": "死者包括札波羅熱 (Zaporizhzhia) 的一位母親和她的兩個女兒，而對基輔的持續攻擊導致數千人停電。",
+  "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+  "published": "Wed, 23 Dec 2026 18:43:15 GMT",
+  "source": "BBC News · World",
+  "contentType": "rss-summary",
+  "paragraphs": [
+    {
+      "en": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "zh": "死者包括札波羅熱 (Zaporizhzhia) 的一位母親和她的兩個女兒，而基輔 (Kyiv) 持續遭到攻擊，導致數千人停電。"
+    }
+  ],
+  "words": [
+    {
+      "word": "daughters",
+      "meaning": "女兒",
+      "example": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+    },
+    {
+      "word": "sustained",
+      "meaning": "持續的",
+      "example": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+    },
+    {
+      "word": "thousands",
+      "meaning": "千",
+      "example": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+    },
+    {
+      "word": "include",
+      "meaning": "包括",
+      "example": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+    },
+    {
+      "word": "attack",
+      "meaning": "攻擊",
+      "example": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+    }
+  ],
+  "questions": [
+    {
+      "question": "在文章中，‘daughters’ 最接近哪個意思？",
+      "options": [
+        "女兒",
+        "千",
+        "持續的"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "在文章中，‘sustained’ 最接近哪個意思？",
+      "options": [
+        "千",
+        "持續的",
+        "女兒"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "在文章中，‘thousands’ 最接近哪個意思？",
+      "options": [
+        "持續的",
+        "女兒",
+        "千"
+      ],
+      "answer": 2
+    }
+  ]
 }
