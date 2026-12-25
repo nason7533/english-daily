@@ -1,74 +1,74 @@
 {
   "status": "published",
-  "checkedOn": "2026-12-25",
-  "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-  "titleZh": "烏克蘭與歐洲盟國呼籲將 48 小時停火延長至 1 月",
-  "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-  "summaryZh": "基輔與英國和法國等幾個國家提議，將目前的停火延長兩週，甚至更長時間。",
-  "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-  "published": "Thu, 24 Dec 2026 13:27:00 GMT",
+  "checkedOn": "2026-12-26",
+  "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+  "titleZh": "俄羅斯與烏克蘭的聖誕節停火仍在持續，但克里姆林宮拒絕延長停火的呼籲。",
+  "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+  "summaryZh": "雙方都指責對方違反停火協議，但在三次短暫停火中的第二次停火期間，雙方都沒有報告發生重大攻擊事件。",
+  "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+  "published": "Fri, 25 Dec 2026 13:03:48 GMT",
   "source": "BBC News · World",
   "contentType": "rss-summary",
   "paragraphs": [
     {
-      "en": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-      "zh": "基輔與英國和法國等幾個國家提議，將目前的停火延長兩週，甚至更長時間。"
+      "en": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "zh": "雙方都指責對方違反停火協議，但在三次短暫停火中的第二次停火期間，雙方都沒有報告發生重大攻擊事件。"
     }
   ],
   "words": [
     {
-      "word": "ceasefire",
+      "word": "ceasefires",
       "meaning": "停火",
-      "example": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+      "example": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires."
     },
     {
-      "word": "including",
-      "meaning": "包括",
-      "example": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+      "word": "violations",
+      "meaning": "違反",
+      "example": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires."
     },
     {
-      "word": "extended",
-      "meaning": "延伸擴充",
-      "example": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+      "word": "reported",
+      "meaning": "已報錯",
+      "example": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires."
     },
     {
-      "word": "current",
-      "meaning": "活期",
-      "example": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+      "word": "accused",
+      "meaning": "被告",
+      "example": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires."
     },
     {
-      "word": "nations",
-      "meaning": "國家",
-      "example": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+      "word": "neither",
+      "meaning": "皆不",
+      "example": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires."
     }
   ],
   "questions": [
     {
-      "question": "在文章中，‘ceasefire’ 最接近哪個意思？",
+      "question": "在文章中，‘ceasefires’ 最接近哪個意思？",
       "options": [
-        "包括",
-        "延伸擴充",
-        "停火"
+        "停火",
+        "已報錯",
+        "違反"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "在文章中，‘violations’ 最接近哪個意思？",
+      "options": [
+        "已報錯",
+        "停火",
+        "違反"
       ],
       "answer": 2
     },
     {
-      "question": "在文章中，‘including’ 最接近哪個意思？",
+      "question": "在文章中，‘reported’ 最接近哪個意思？",
       "options": [
-        "停火",
-        "包括",
-        "延伸擴充"
-      ],
-      "answer": 1
-    },
-    {
-      "question": "在文章中，‘extended’ 最接近哪個意思？",
-      "options": [
-        "包括",
-        "延伸擴充",
+        "已報錯",
+        "違反",
         "停火"
       ],
-      "answer": 1
+      "answer": 0
     }
   ]
 }
