@@ -1,72 +1,72 @@
 {
   "status": "published",
-  "checkedOn": "2026-12-27",
-  "title": "Hezbollah's top military commander killed in Israeli air strike",
-  "titleZh": "真主黨的最高軍事指揮官在以色列的空襲中喪生",
-  "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-  "summaryZh": "這是自加迪·艾森科特 (Gadi Eisenkot) 本月稍早就任以色列總理以來，以色列對真主黨發動的最重大攻擊。",
-  "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-  "published": "Sun, 27 Dec 2026 05:17:18 GMT",
+  "checkedOn": "2026-12-28",
+  "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+  "titleZh": "美國大使表示，隨著軍事活動引起關注，古巴政權「岌岌可危」",
+  "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+  "summaryZh": "美國眾議員麥克·瓦茲 (Mike Waltz) 的這番言論正值外界揣測美國正考慮對其加勒比鄰國採取軍事行動之際。",
+  "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+  "published": "Sun, 27 Dec 2026 08:33:11 GMT",
   "source": "BBC News · World",
   "contentType": "rss-summary",
   "paragraphs": [
     {
-      "en": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "zh": "這是自加迪·艾森科特 (Gadi Eisenkot) 本月稍早就任以色列總理以來，以色列對真主黨發動的最重大攻擊。"
+      "en": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "zh": "美國眾議員麥克·瓦茲 (Mike Waltz) 的這番言論正值外界越來越多揣測美國正考慮對其加勒比鄰國採取軍事行動之際。"
     }
   ],
   "words": [
     {
-      "word": "significant",
-      "meaning": "顯著",
-      "example": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+      "word": "considering",
+      "meaning": "考慮到",
+      "example": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
     },
     {
-      "word": "minister",
-      "meaning": "部長",
-      "example": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+      "word": "speculation",
+      "meaning": "投機",
+      "example": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
     },
     {
-      "word": "earlier",
-      "meaning": "私人頻道。",
-      "example": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+      "word": "ambassador",
+      "meaning": "大使",
+      "example": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
     },
     {
-      "word": "attack",
-      "meaning": "攻擊",
-      "example": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+      "word": "neighbour",
+      "meaning": "鄰居",
+      "example": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
     },
     {
-      "word": "became",
-      "meaning": "成為",
-      "example": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+      "word": "military",
+      "meaning": "軍事",
+      "example": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
     }
   ],
   "questions": [
     {
-      "question": "在文章中，‘significant’ 最接近哪個意思？",
+      "question": "在文章中，‘considering’ 最接近哪個意思？",
       "options": [
-        "私人頻道。",
-        "顯著",
-        "部長"
+        "大使",
+        "考慮到",
+        "投機"
       ],
       "answer": 1
     },
     {
-      "question": "在文章中，‘minister’ 最接近哪個意思？",
+      "question": "在文章中，‘speculation’ 最接近哪個意思？",
       "options": [
-        "部長",
-        "私人頻道。",
-        "顯著"
+        "大使",
+        "投機",
+        "考慮到"
       ],
-      "answer": 0
+      "answer": 1
     },
     {
-      "question": "在文章中，‘earlier’ 最接近哪個意思？",
+      "question": "在文章中，‘ambassador’ 最接近哪個意思？",
       "options": [
-        "私人頻道。",
-        "部長",
-        "顯著"
+        "大使",
+        "投機",
+        "考慮到"
       ],
       "answer": 0
     }
