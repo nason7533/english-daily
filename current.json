@@ -1,5 +1,74 @@
 {
-  "status": "no-new",
+  "status": "published",
   "checkedOn": "2026-12-27",
-  "reason": "translation-unavailable"
+  "title": "Hezbollah's top military commander killed in Israeli air strike",
+  "titleZh": "真主黨的最高軍事指揮官在以色列的空襲中喪生",
+  "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+  "summaryZh": "這是自加迪·艾森科特 (Gadi Eisenkot) 本月稍早就任以色列總理以來，以色列對真主黨發動的最重大攻擊。",
+  "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+  "published": "Sun, 27 Dec 2026 05:17:18 GMT",
+  "source": "BBC News · World",
+  "contentType": "rss-summary",
+  "paragraphs": [
+    {
+      "en": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "zh": "這是自加迪·艾森科特 (Gadi Eisenkot) 本月稍早就任以色列總理以來，以色列對真主黨發動的最重大攻擊。"
+    }
+  ],
+  "words": [
+    {
+      "word": "significant",
+      "meaning": "顯著",
+      "example": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+    },
+    {
+      "word": "minister",
+      "meaning": "部長",
+      "example": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+    },
+    {
+      "word": "earlier",
+      "meaning": "私人頻道。",
+      "example": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+    },
+    {
+      "word": "attack",
+      "meaning": "攻擊",
+      "example": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+    },
+    {
+      "word": "became",
+      "meaning": "成為",
+      "example": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+    }
+  ],
+  "questions": [
+    {
+      "question": "在文章中，‘significant’ 最接近哪個意思？",
+      "options": [
+        "私人頻道。",
+        "顯著",
+        "部長"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "在文章中，‘minister’ 最接近哪個意思？",
+      "options": [
+        "部長",
+        "私人頻道。",
+        "顯著"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "在文章中，‘earlier’ 最接近哪個意思？",
+      "options": [
+        "私人頻道。",
+        "部長",
+        "顯著"
+      ],
+      "answer": 0
+    }
+  ]
 }
