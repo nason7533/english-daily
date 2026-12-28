@@ -1,74 +1,74 @@
 {
   "status": "published",
-  "checkedOn": "2026-12-28",
-  "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-  "titleZh": "美國大使表示，隨著軍事活動引起關注，古巴政權「岌岌可危」",
-  "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-  "summaryZh": "美國眾議員麥克·瓦茲 (Mike Waltz) 的這番言論正值外界揣測美國正考慮對其加勒比鄰國採取軍事行動之際。",
-  "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-  "published": "Sun, 27 Dec 2026 08:33:11 GMT",
+  "checkedOn": "2026-12-29",
+  "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+  "titleZh": "被罷黜的總理謝赫·哈希納 (Sheikh Hasina) 在試圖返回孟加拉失敗後誓言捲土重來。",
+  "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+  "summaryZh": "儘管面臨死刑，這位 79 歲的領袖仍表示她想結束流亡生活，返回緬甸。",
+  "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+  "published": "Mon, 28 Dec 2026 10:58:53 GMT",
   "source": "BBC News · World",
   "contentType": "rss-summary",
   "paragraphs": [
     {
-      "en": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "zh": "美國眾議員麥克·瓦茲 (Mike Waltz) 的這番言論正值外界越來越多揣測美國正考慮對其加勒比鄰國採取軍事行動之際。"
+      "en": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "zh": "儘管面臨死刑，這位 79 歲的領袖仍表示她想結束流亡生活，返回緬甸。"
     }
   ],
   "words": [
     {
-      "word": "considering",
-      "meaning": "考慮到",
-      "example": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+      "word": "sentence",
+      "meaning": "句子",
+      "example": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
     },
     {
-      "word": "speculation",
-      "meaning": "投機",
-      "example": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+      "word": "year-old",
+      "meaning": "歲",
+      "example": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
     },
     {
-      "word": "ambassador",
-      "meaning": "大使",
-      "example": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+      "word": "facing",
+      "meaning": "面向",
+      "example": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
     },
     {
-      "word": "neighbour",
-      "meaning": "鄰居",
-      "example": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+      "word": "leader",
+      "meaning": "前置字元",
+      "example": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
     },
     {
-      "word": "military",
-      "meaning": "軍事",
-      "example": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+      "word": "return",
+      "meaning": "退回",
+      "example": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
     }
   ],
   "questions": [
     {
-      "question": "在文章中，‘considering’ 最接近哪個意思？",
+      "question": "在文章中，‘sentence’ 最接近哪個意思？",
       "options": [
-        "大使",
-        "考慮到",
-        "投機"
+        "歲",
+        "句子",
+        "面向"
       ],
       "answer": 1
     },
     {
-      "question": "在文章中，‘speculation’ 最接近哪個意思？",
+      "question": "在文章中，‘year-old’ 最接近哪個意思？",
       "options": [
-        "大使",
-        "投機",
-        "考慮到"
-      ],
-      "answer": 1
-    },
-    {
-      "question": "在文章中，‘ambassador’ 最接近哪個意思？",
-      "options": [
-        "大使",
-        "投機",
-        "考慮到"
+        "歲",
+        "面向",
+        "句子"
       ],
       "answer": 0
+    },
+    {
+      "question": "在文章中，‘facing’ 最接近哪個意思？",
+      "options": [
+        "歲",
+        "面向",
+        "句子"
+      ],
+      "answer": 1
     }
   ]
 }
