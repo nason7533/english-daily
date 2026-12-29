@@ -1,72 +1,72 @@
 {
   "status": "published",
-  "checkedOn": "2026-12-29",
-  "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-  "titleZh": "被罷黜的總理謝赫·哈希納 (Sheikh Hasina) 在試圖返回孟加拉失敗後誓言捲土重來。",
-  "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-  "summaryZh": "儘管面臨死刑，這位 79 歲的領袖仍表示她想結束流亡生活，返回緬甸。",
-  "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-  "published": "Mon, 28 Dec 2026 10:58:53 GMT",
+  "checkedOn": "2026-12-30",
+  "title": "US strike on Havana in maps and images",
+  "titleZh": "美國對哈瓦那的襲擊地圖與圖片",
+  "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
+  "summaryZh": "衛星影像顯示，至少有一棟建築物幾乎被完全摧毀。",
+  "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+  "published": "Tue, 29 Dec 2026 13:34:52 GMT",
   "source": "BBC News · World",
   "contentType": "rss-summary",
   "paragraphs": [
     {
-      "en": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "zh": "儘管面臨死刑，這位 79 歲的領袖仍表示她想結束流亡生活，返回緬甸。"
+      "en": "Satellite images showed at least one building had been almost entirely destroyed.",
+      "zh": "衛星影像顯示，至少有一棟建築物幾乎被完全摧毀。"
     }
   ],
   "words": [
     {
-      "word": "sentence",
-      "meaning": "句子",
-      "example": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
+      "word": "destroyed",
+      "meaning": "已銷毀",
+      "example": "Satellite images showed at least one building had been almost entirely destroyed."
     },
     {
-      "word": "year-old",
-      "meaning": "歲",
-      "example": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
+      "word": "building",
+      "meaning": "建築",
+      "example": "Satellite images showed at least one building had been almost entirely destroyed."
     },
     {
-      "word": "facing",
-      "meaning": "面向",
-      "example": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
+      "word": "entirely",
+      "meaning": "⼊的召叫。",
+      "example": "Satellite images showed at least one building had been almost entirely destroyed."
     },
     {
-      "word": "leader",
-      "meaning": "前置字元",
-      "example": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
+      "word": "images",
+      "meaning": "影像",
+      "example": "Satellite images showed at least one building had been almost entirely destroyed."
     },
     {
-      "word": "return",
-      "meaning": "退回",
-      "example": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
+      "word": "showed",
+      "meaning": "表演",
+      "example": "Satellite images showed at least one building had been almost entirely destroyed."
     }
   ],
   "questions": [
     {
-      "question": "在文章中，‘sentence’ 最接近哪個意思？",
+      "question": "在文章中，‘destroyed’ 最接近哪個意思？",
       "options": [
-        "歲",
-        "句子",
-        "面向"
+        "建築",
+        "已銷毀",
+        "⼊的召叫。"
       ],
       "answer": 1
     },
     {
-      "question": "在文章中，‘year-old’ 最接近哪個意思？",
+      "question": "在文章中，‘building’ 最接近哪個意思？",
       "options": [
-        "歲",
-        "面向",
-        "句子"
+        "建築",
+        "⼊的召叫。",
+        "已銷毀"
       ],
       "answer": 0
     },
     {
-      "question": "在文章中，‘facing’ 最接近哪個意思？",
+      "question": "在文章中，‘entirely’ 最接近哪個意思？",
       "options": [
-        "歲",
-        "面向",
-        "句子"
+        "已銷毀",
+        "⼊的召叫。",
+        "建築"
       ],
       "answer": 1
     }
