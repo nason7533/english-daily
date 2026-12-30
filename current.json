@@ -1,74 +1,74 @@
 {
   "status": "published",
-  "checkedOn": "2026-12-30",
-  "title": "US strike on Havana in maps and images",
-  "titleZh": "美國對哈瓦那的襲擊地圖與圖片",
-  "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
-  "summaryZh": "衛星影像顯示，至少有一棟建築物幾乎被完全摧毀。",
-  "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-  "published": "Tue, 29 Dec 2026 13:34:52 GMT",
+  "checkedOn": "2026-12-31",
+  "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+  "titleZh": "古巴總統迪亞斯-卡內爾表示，古巴「不會向帝國屈膝」。",
+  "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+  "summaryZh": "在美國軍隊對哈瓦那的一處造船廠發動攻擊兩天後，古巴總統發表了強硬言論。",
+  "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+  "published": "Wed, 30 Dec 2026 16:12:12 GMT",
   "source": "BBC News · World",
   "contentType": "rss-summary",
   "paragraphs": [
     {
-      "en": "Satellite images showed at least one building had been almost entirely destroyed.",
-      "zh": "衛星影像顯示，至少有一棟建築物幾乎被完全摧毀。"
+      "en": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "zh": "在美國軍隊對哈瓦那的一處造船廠發動攻擊兩天後，古巴總統發表了強硬言論。"
     }
   ],
   "words": [
     {
-      "word": "destroyed",
-      "meaning": "已銷毀",
-      "example": "Satellite images showed at least one building had been almost entirely destroyed."
+      "word": "president",
+      "meaning": "總統",
+      "example": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
     },
     {
-      "word": "building",
-      "meaning": "建築",
-      "example": "Satellite images showed at least one building had been almost entirely destroyed."
+      "word": "launched",
+      "meaning": "推出",
+      "example": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
     },
     {
-      "word": "entirely",
-      "meaning": "⼊的召叫。",
-      "example": "Satellite images showed at least one building had been almost entirely destroyed."
+      "word": "military",
+      "meaning": "軍事",
+      "example": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
     },
     {
-      "word": "images",
-      "meaning": "影像",
-      "example": "Satellite images showed at least one building had been almost entirely destroyed."
+      "word": "shipyard",
+      "meaning": "船廠",
+      "example": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
     },
     {
-      "word": "showed",
-      "meaning": "表演",
-      "example": "Satellite images showed at least one building had been almost entirely destroyed."
+      "word": "defiant",
+      "meaning": "藐視的",
+      "example": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
     }
   ],
   "questions": [
     {
-      "question": "在文章中，‘destroyed’ 最接近哪個意思？",
+      "question": "在文章中，‘president’ 最接近哪個意思？",
       "options": [
-        "建築",
-        "已銷毀",
-        "⼊的召叫。"
+        "推出",
+        "總統",
+        "軍事"
       ],
       "answer": 1
     },
     {
-      "question": "在文章中，‘building’ 最接近哪個意思？",
+      "question": "在文章中，‘launched’ 最接近哪個意思？",
       "options": [
-        "建築",
-        "⼊的召叫。",
-        "已銷毀"
+        "總統",
+        "推出",
+        "軍事"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "在文章中，‘military’ 最接近哪個意思？",
+      "options": [
+        "軍事",
+        "總統",
+        "推出"
       ],
       "answer": 0
-    },
-    {
-      "question": "在文章中，‘entirely’ 最接近哪個意思？",
-      "options": [
-        "已銷毀",
-        "⼊的召叫。",
-        "建築"
-      ],
-      "answer": 1
     }
   ]
 }
