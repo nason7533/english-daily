@@ -1,74 +1,74 @@
 {
   "status": "published",
-  "checkedOn": "2026-12-31",
-  "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-  "titleZh": "古巴總統迪亞斯-卡內爾表示，古巴「不會向帝國屈膝」。",
-  "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-  "summaryZh": "在美國軍隊對哈瓦那的一處造船廠發動攻擊兩天後，古巴總統發表了強硬言論。",
-  "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-  "published": "Wed, 30 Dec 2026 16:12:12 GMT",
+  "checkedOn": "2027-01-01",
+  "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+  "titleZh": "喀什米爾村莊遭雪崩覆蓋，至少 31 人死亡，數十人失蹤。",
+  "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+  "summaryZh": "在喀什米爾偏遠山谷發生大規模雪崩後，搜救行動仍在持續進行。",
+  "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+  "published": "Thu, 31 Dec 2026 13:29:33 GMT",
   "source": "BBC News · World",
   "contentType": "rss-summary",
   "paragraphs": [
     {
-      "en": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-      "zh": "在美國軍隊對哈瓦那的一處造船廠發動攻擊兩天後，古巴總統發表了強硬言論。"
+      "en": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "zh": "在喀什米爾偏遠山谷發生大規模雪崩後，搜救行動仍在持續進行。"
     }
   ],
   "words": [
     {
-      "word": "president",
-      "meaning": "總統",
-      "example": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
+      "word": "continuing",
+      "meaning": "持續",
+      "example": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
     },
     {
-      "word": "launched",
-      "meaning": "推出",
-      "example": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
+      "word": "operations",
+      "meaning": "營運",
+      "example": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
     },
     {
-      "word": "military",
-      "meaning": "軍事",
-      "example": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
+      "word": "avalanche",
+      "meaning": "雪崩",
+      "example": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
     },
     {
-      "word": "shipyard",
-      "meaning": "船廠",
-      "example": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
+      "word": "massive",
+      "meaning": "龐大",
+      "example": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
     },
     {
-      "word": "defiant",
-      "meaning": "藐視的",
-      "example": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
+      "word": "remote",
+      "meaning": "遠端存放庫",
+      "example": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
     }
   ],
   "questions": [
     {
-      "question": "在文章中，‘president’ 最接近哪個意思？",
+      "question": "在文章中，‘continuing’ 最接近哪個意思？",
       "options": [
-        "推出",
-        "總統",
-        "軍事"
+        "營運",
+        "持續",
+        "雪崩"
       ],
       "answer": 1
     },
     {
-      "question": "在文章中，‘launched’ 最接近哪個意思？",
+      "question": "在文章中，‘operations’ 最接近哪個意思？",
       "options": [
-        "總統",
-        "推出",
-        "軍事"
+        "雪崩",
+        "營運",
+        "持續"
       ],
       "answer": 1
     },
     {
-      "question": "在文章中，‘military’ 最接近哪個意思？",
+      "question": "在文章中，‘avalanche’ 最接近哪個意思？",
       "options": [
-        "軍事",
-        "總統",
-        "推出"
+        "持續",
+        "營運",
+        "雪崩"
       ],
-      "answer": 0
+      "answer": 2
     }
   ]
 }
