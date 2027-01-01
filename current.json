@@ -1,74 +1,74 @@
 {
   "status": "published",
-  "checkedOn": "2027-01-01",
-  "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-  "titleZh": "喀什米爾村莊遭雪崩覆蓋，至少 31 人死亡，數十人失蹤。",
-  "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-  "summaryZh": "在喀什米爾偏遠山谷發生大規模雪崩後，搜救行動仍在持續進行。",
-  "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-  "published": "Thu, 31 Dec 2026 13:29:33 GMT",
+  "checkedOn": "2027-01-02",
+  "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+  "titleZh": "勞爾·卡斯楚表示古巴將「克服障礙」，而川普則表示卡斯楚家族可能會離開該國。",
+  "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+  "summaryZh": "川普總統表示，他預期卡斯楚家族「將會離開」古巴，且「所有選項」都仍在考慮中。",
+  "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+  "published": "Fri, 01 Jan 2027 10:41:37 GMT",
   "source": "BBC News · World",
   "contentType": "rss-summary",
   "paragraphs": [
     {
-      "en": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "zh": "在喀什米爾偏遠山谷發生大規模雪崩後，搜救行動仍在持續進行。"
+      "en": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+      "zh": "川普總統表示，他預期卡斯楚家族「將會離開」古巴，且「所有選項」都仍在考慮之列。"
     }
   ],
   "words": [
     {
-      "word": "continuing",
-      "meaning": "持續",
-      "example": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+      "word": "expects",
+      "meaning": "預期",
+      "example": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
     },
     {
-      "word": "operations",
-      "meaning": "營運",
-      "example": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+      "word": "leaving",
+      "meaning": "離開",
+      "example": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
     },
     {
-      "word": "avalanche",
-      "meaning": "雪崩",
-      "example": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+      "word": "options",
+      "meaning": "選項",
+      "example": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
     },
     {
-      "word": "massive",
-      "meaning": "龐大",
-      "example": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+      "word": "family",
+      "meaning": "家庭",
+      "example": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
     },
     {
-      "word": "remote",
-      "meaning": "遠端存放庫",
-      "example": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+      "word": "remain",
+      "meaning": "剩餘",
+      "example": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
     }
   ],
   "questions": [
     {
-      "question": "在文章中，‘continuing’ 最接近哪個意思？",
+      "question": "在文章中，‘expects’ 最接近哪個意思？",
       "options": [
-        "營運",
-        "持續",
-        "雪崩"
+        "離開",
+        "預期",
+        "選項"
       ],
       "answer": 1
     },
     {
-      "question": "在文章中，‘operations’ 最接近哪個意思？",
+      "question": "在文章中，‘leaving’ 最接近哪個意思？",
       "options": [
-        "雪崩",
-        "營運",
-        "持續"
+        "離開",
+        "選項",
+        "預期"
       ],
-      "answer": 1
+      "answer": 0
     },
     {
-      "question": "在文章中，‘avalanche’ 最接近哪個意思？",
+      "question": "在文章中，‘options’ 最接近哪個意思？",
       "options": [
-        "持續",
-        "營運",
-        "雪崩"
+        "選項",
+        "離開",
+        "預期"
       ],
-      "answer": 2
+      "answer": 0
     }
   ]
 }
