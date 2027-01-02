@@ -1,74 +1,64 @@
 {
   "status": "published",
-  "checkedOn": "2027-01-02",
-  "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-  "titleZh": "勞爾·卡斯楚表示古巴將「克服障礙」，而川普則表示卡斯楚家族可能會離開該國。",
-  "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-  "summaryZh": "川普總統表示，他預期卡斯楚家族「將會離開」古巴，且「所有選項」都仍在考慮中。",
-  "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-  "published": "Fri, 01 Jan 2027 10:41:37 GMT",
+  "checkedOn": "2027-01-03",
+  "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+  "titleZh": "傑瑞米·鮑恩 (Jeremy Bowen)：成功的戰爭有明確的戰略目標，而這場戰爭沒有",
+  "summary": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+  "summaryZh": "美國和以色列再次掀起對伊朗的戰爭。但這場衝突的目標是什麼？",
+  "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+  "published": "Sat, 02 Jan 2027 13:33:15 GMT",
   "source": "BBC News · World",
   "contentType": "rss-summary",
   "paragraphs": [
     {
-      "en": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-      "zh": "川普總統表示，他預期卡斯楚家族「將會離開」古巴，且「所有選項」都仍在考慮之列。"
+      "en": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+      "zh": "美國和以色列再次掀起對伊朗的戰爭。但這場衝突的目標是什麼？"
     }
   ],
   "words": [
     {
-      "word": "expects",
-      "meaning": "預期",
-      "example": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
+      "word": "objective",
+      "meaning": "目標 (objective)",
+      "example": "But what is the objective of this conflict?"
     },
     {
-      "word": "leaving",
-      "meaning": "離開",
-      "example": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
+      "word": "reignited",
+      "meaning": "重燃",
+      "example": "The United States and Israel have reignited their war against Iran."
     },
     {
-      "word": "options",
-      "meaning": "選項",
-      "example": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
-    },
-    {
-      "word": "family",
-      "meaning": "家庭",
-      "example": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
-    },
-    {
-      "word": "remain",
-      "meaning": "剩餘",
-      "example": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
+      "word": "conflict",
+      "meaning": "衝突",
+      "example": "But what is the objective of this conflict?"
     }
   ],
   "questions": [
     {
-      "question": "在文章中，‘expects’ 最接近哪個意思？",
+      "question": "在文章中，‘objective’ 最接近哪個意思？",
       "options": [
-        "離開",
-        "預期",
-        "選項"
+        "衝突",
+        "重燃",
+        "目標 (objective)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "在文章中，‘reignited’ 最接近哪個意思？",
+      "options": [
+        "目標 (objective)",
+        "重燃",
+        "衝突"
       ],
       "answer": 1
     },
     {
-      "question": "在文章中，‘leaving’ 最接近哪個意思？",
+      "question": "在文章中，‘conflict’ 最接近哪個意思？",
       "options": [
-        "離開",
-        "選項",
-        "預期"
+        "重燃",
+        "衝突",
+        "目標 (objective)"
       ],
-      "answer": 0
-    },
-    {
-      "question": "在文章中，‘options’ 最接近哪個意思？",
-      "options": [
-        "選項",
-        "離開",
-        "預期"
-      ],
-      "answer": 0
+      "answer": 1
     }
   ]
 }
